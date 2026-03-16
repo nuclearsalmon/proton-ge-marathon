@@ -244,6 +244,9 @@ apply_all_in_dir() {
 
 ### (2-5) WINE HOTFIX/BACKPORT SECTION ###
 
+    echo "WINE: -HOTFIX- implement cert chain option"
+    apply_patch "../patches/wine-hotfixes/winhttp_session_cert_chain.patch"
+
 ### END WINE HOTFIX/BACKPORT SECTION ###
 
 ### (2-6) WINE PENDING UPSTREAM SECTION ###
